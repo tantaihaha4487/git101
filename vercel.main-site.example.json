@@ -1,0 +1,13 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "rewrites": [
+    {
+      "source": "/git101",
+      "destination": "https://git101-three.vercel.app/git101/"
+    },
+    {
+      "source": "/git101/:path*",
+      "destination": "https://git101-three.vercel.app/git101/:path*"
+    }
+  ]
+}

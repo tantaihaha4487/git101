@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Git101 icon">
+  <rect width="64" height="64" rx="16" fill="#f05133"/>
+  <path d="M32 10 54 32 32 54 10 32Z" fill="#fff" opacity="0.2"/>
+  <path d="M23 15.5a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7Zm18 0a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7Zm0 18a3.5 3.5 0 1 1 0 7 3.5 3.5 0 0 1 0-7ZM23 31a3 3 0 0 1 2 5.24v6.26a3.5 3.5 0 1 1-2 0v-6.26A3 3 0 0 1 23 31Z" fill="#fff"/>
+</svg>
